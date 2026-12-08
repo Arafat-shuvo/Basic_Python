@@ -1,6 +1,6 @@
 # 🐍 Basic Python
 
-A collection of basic Python programs and examples for beginners. This repository covers fundamental Python concepts with simple, well-organized code examples.
+A beginner-friendly collection of Python programs, examples, and small problem-solving exercises. Each topic has its own directory and runnable `.py` files.
 
 ## 📚 Topics Covered
 
@@ -10,15 +10,11 @@ A collection of basic Python programs and examples for beginners. This repositor
 - Conditional Statements (`if`, `elif`, `else`)
 - Loops (`for`, `while`)
 - Functions
-- Lists
-- Tuples
-- Sets
-- Dictionaries
+- Lists, List Slicing, and List Comprehension
+- Tuples, Sets, and Dictionaries
 - Strings
-- List Slicing
-- List Comprehension
 - Lambda Functions
-- `map()`, `filter()`, `reduce()`
+- `map()`, `filter()`, and `reduce()`
 - File Handling
 - Exception Handling
 - Modules and Packages
@@ -27,81 +23,107 @@ A collection of basic Python programs and examples for beginners. This repositor
 
 ## 📂 Project Structure
 
-```
-Basic-Python/
-│
+```text
+Maya/
 ├── Variables/
+│   └── variables_and_types.py
+├── Input_Output/
+│   └── input_output.py
 ├── Operators/
+│   └── operators.py
 ├── Conditional_Statements/
+│   └── grade_checker.py
 ├── Loops/
+│   ├── for_loop.py
+│   └── while_loop.py
 ├── Functions/
+│   └── functions.py
 ├── Lists/
+│   ├── lists.py
+│   ├── list_slicing.py
+│   └── list_comprehension.py
 ├── Tuples/
+│   └── tuples.py
 ├── Sets/
+│   └── sets.py
 ├── Dictionaries/
+│   └── dictionaries.py
 ├── Strings/
+│   └── strings.py
+├── Lambda_Functions/
+│   └── lambda_functions.py
+├── Map_Filter_Reduce/
+│   └── map_filter_reduce.py
 ├── File_Handling/
+│   └── file_handling.py
 ├── Exception_Handling/
+│   └── exception_handling.py
+├── Modules_and_Packages/
+│   └── math_module.py
 ├── OOP/
-└── README.md
+│   ├── class_and_object.py
+│   └── inheritance.py
+└── Problem_Solving/
+    ├── even_or_odd.py
+    └── factorial.py
 ```
 
 ## 🚀 Getting Started
 
-### Clone the Repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Basic-Python.git
+git clone https://github.com/Arafat-shuvo/Maya.git
+cd Maya
 ```
 
-### Navigate to the Project
+### 2. Check your Python version
+
+Python 3.8 or newer is recommended.
 
 ```bash
-cd Basic-Python
+python3 --version
 ```
 
-### Run a Python File
+### 3. Run an example
+
+Run commands from the repository root:
 
 ```bash
-python filename.py
+python3 Variables/variables_and_types.py
+python3 Loops/for_loop.py
+python3 Lists/list_comprehension.py
+python3 OOP/class_and_object.py
 ```
 
-or
+Some examples request input from the terminal. The file-handling example creates `sample.txt` in its own directory.
 
-```bash
-python3 filename.py
-```
+## 🧰 Requirements
 
-## 🎯 Prerequisites
+- Python 3.8+
+- No third-party packages are required; examples use the Python standard library.
 
-- Python 3.8 or higher
-- VS Code, PyCharm, or any Python IDE
+## 🎯 Who Is This For?
 
-## 💡 Purpose
+- People learning Python for the first time
+- Students who want simple code examples
+- Learners practising programming fundamentals
+- Anyone who needs a quick revision of Python basics
 
-This repository is designed for:
+## 🤝 Contributing
 
-- Beginners learning Python
-- Students preparing for exams
-- Practice coding problems
-- Quick revision of Python basics
-
-## 🤝 Contributions
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a new branch
-3. Make your changes
-4. Commit your changes
-5. Open a Pull Request
+1. Fork this repository.
+2. Create a feature branch.
+3. Add or improve an example.
+4. Test your Python file.
+5. Open a pull request.
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+MIT License. See [LICENSE](LICENSE) if present in this repository.
 
 ## 👨‍💻 Author
 
 **Md. Arafat Hossain**
 
-If you find this repository helpful, don't forget to ⭐ star the repository. yaaaaa!
+If you find this repository useful, consider giving it a ⭐.
